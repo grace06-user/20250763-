@@ -1,0 +1,4 @@
+Input: scaffold_representatives.csv (450 compounds).
+Hard filter: Delaney ESOL MLP predicted logS >= -4. Model settings and held-out scaffold-split MAE are in model_screen_metrics.txt.
+ADMET: join supplied chembl_37_admet_predictions.csv by exact ChEMBL ID. AMES, Carcinogens_Lagunin, ClinTox, DILI and hERG scores >=0.5 are recorded as review flags only, not exclusions; probabilities are not treated as calibrated clinical risk.
+PTGS2 activity: not filtered because no target-specific activity model is present in the project. This list is an intermediate shortlist, not confirmed PTGS2 actives.

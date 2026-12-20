@@ -1,0 +1,9 @@
+﻿stage,count
+Bemis-Murcko representatives,450
+solubility predicted logS >= -4,125
+solubility excluded logS < -4,325
+ADMET records found in supplied prediction file,1
+"ADMET high-risk warnings (any of AMES/Carcinogens/ClinTox/DILI/hERG >= 0.5; flagged, not excluded)",0
+ADMET unavailable,124
+PTGS2 activity evaluated,0
+final list after available hard filter; before PTGS2 activity evaluation,125

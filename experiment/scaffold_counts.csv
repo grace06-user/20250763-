@@ -1,0 +1,7 @@
+﻿metric,count
+Ro5-retained molecules,453
+unique Bemis-Murcko scaffold groups,442
+representatives selected (max 3 per group),450
+singleton scaffold groups,435
+groups with >=2 members,7
+RDKit version,2026.03.6

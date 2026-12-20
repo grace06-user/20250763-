@@ -1,0 +1,9 @@
+﻿metric,count
+screened candidates,125
+3D prepared,124
+docked with poses,124
+input IDs with no docking pose,0
+3D preparation failures,1
+docking poses written,1116
+settings,GNINA latest (v1.3.3); CPU 8; seed 20261220; exhaustiveness 8; num_modes 9; no GPU
+box,"autobox from co-crystal JMS, autobox_add 4 Angstrom"
