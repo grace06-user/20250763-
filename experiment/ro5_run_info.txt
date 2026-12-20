@@ -1,4 +1,0 @@
-input=chembl_37_id_smiles.txt
-RDKit=2026.03.6
-sampling=512 IDs with smallest SHA256("w13:" + chembl_id)
-criteria=MW<=500 Da; cLogP<=5; HBD<=5; HBA<=10; retain <=1 violation

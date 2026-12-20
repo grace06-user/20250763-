@@ -1,8 +1,0 @@
-Image: gnina/gnina:latest; resolved digest sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2; GNINA v1.3.3
-Target: human PTGS2, PDB 5IKQ; chain A receptor with COH cofactor retained.
-Pocket: autobox from co-crystal ligand JMS, autobox_add=4 A.
-Ligand input: RDKit 2026.03.6 3D conformers, MMFF94 minimization, fixed per-ID seed sequence; 1 preparation failure.
-Docking: CPU only (container did not detect NVIDIA driver); --cpu 8 --seed 20261220 --exhaustiveness 8 --num_modes 9.
-GNINA output default pose ordering by CNN pose score. Scores reported separately; affinity lower is preferred, CNN pose score higher is preferred. They are not experimental binding affinities or efficacy.
-Some starting conformers were outside the pocket box; GNINA logged initial-pose-outside-box warnings while returning 9 poses per docked ID.
-A 3D embedding failure is listed in docking_failures.csv.

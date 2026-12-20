@@ -1,8 +1,0 @@
-﻿metric,count
-total_records,2897819
-fixed_sample,512
-valid_unique_smiles,512
-ro5_pass_le_1_violation,453
-excluded_invalid_smiles,0
-excluded_duplicate_structure,0
-excluded_ro5_more_than_1,59
